@@ -9,8 +9,8 @@ const PORT = process.env.PORT || 3001;
 // Konfigurasi koneksi database
 const dbConfig = {
   host: process.env.DB_HOST || "localhost",
-  user: process.env.DB_USER || "root",
-  password: process.env.DB_PASS || "",
+  user: process.env.DB_USER || "hubnet",
+  password: process.env.DB_PASS || "JasHubnet2025#",
   database: process.env.DB_NAME || "hubnet",
 };
 
